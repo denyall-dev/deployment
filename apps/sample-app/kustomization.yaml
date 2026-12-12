@@ -1,4 +1,4 @@
-# CI of sample-app rewrites newName/newTag on every push to its main branch.
+# newName/newTag change only through the promote workflow (deploy: pull requests).
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 resources:
